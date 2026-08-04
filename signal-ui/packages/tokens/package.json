@@ -1,0 +1,22 @@
+{
+  "name": "@nexusworks/tokens",
+  "version": "0.1.0",
+  "description": "NexusWorks design tokens — color, spacing, typography, and motion, shared by @nexusworks/react and @nexusworks/angular",
+  "license": "Apache-2.0",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": { "types": "./dist/index.d.ts", "import": "./dist/index.js" },
+    "./css": "./src/tokens.css",
+    "./tokens.json": "./src/tokens.json"
+  },
+  "files": ["dist", "src/tokens.css", "src/tokens.json"],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "lint": "eslint src",
+    "typecheck": "tsc --noEmit",
+    "test": "echo \"no unit tests for pure token data\" && exit 0"
+  },
+  "publishConfig": { "access": "public" }
+}

@@ -1,0 +1,85 @@
+.forge-datatable-wrapper {
+  overflow-x: auto;
+  border: 1px solid var(--forge-color-border);
+  border-radius: var(--forge-radius-lg);
+}
+
+.forge-datatable {
+  width: 100%;
+  border-collapse: collapse;
+  font-family: var(--forge-font-body);
+  font-size: var(--forge-font-size-sm);
+  color: var(--forge-color-fg);
+}
+
+.forge-datatable__caption {
+  text-align: left;
+  padding: var(--forge-space-3) var(--forge-space-4);
+  font-weight: var(--forge-font-weight-semibold);
+  font-size: var(--forge-font-size-md);
+  border-bottom: 1px solid var(--forge-color-border);
+}
+
+.forge-datatable thead th {
+  background-color: var(--forge-color-bg-subtle);
+  font-weight: var(--forge-font-weight-semibold);
+  color: var(--forge-color-fg-muted);
+  border-bottom: 1px solid var(--forge-color-border);
+  white-space: nowrap;
+}
+
+.forge-datatable--comfortable th,
+.forge-datatable--comfortable td {
+  padding: var(--forge-space-3) var(--forge-space-4);
+}
+
+.forge-datatable--compact th,
+.forge-datatable--compact td {
+  padding: var(--forge-space-2) var(--forge-space-3);
+}
+
+.forge-datatable tbody tr {
+  border-bottom: 1px solid var(--forge-color-border);
+}
+.forge-datatable tbody tr:last-child {
+  border-bottom: none;
+}
+
+.forge-datatable__row--clickable {
+  cursor: pointer;
+}
+.forge-datatable__row--clickable:hover {
+  background-color: var(--forge-color-bg-subtle);
+}
+.forge-datatable__row--clickable:focus-visible {
+  outline: none;
+  box-shadow: inset var(--forge-focus-ring);
+}
+
+.forge-datatable__sort-button {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--forge-space-1);
+  background: none;
+  border: none;
+  font: inherit;
+  color: inherit;
+  cursor: pointer;
+  padding: 0;
+}
+.forge-datatable__sort-button:focus-visible {
+  outline: none;
+  box-shadow: var(--forge-focus-ring);
+  border-radius: var(--forge-radius-sm);
+}
+
+.forge-datatable__sort-icon {
+  font-size: 0.75em;
+  opacity: 0.6;
+}
+
+.forge-datatable__status-cell {
+  text-align: center;
+  padding: var(--forge-space-8);
+  color: var(--forge-color-fg-muted);
+}

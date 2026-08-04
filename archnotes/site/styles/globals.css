@@ -1,0 +1,35 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --forge-teal: #0f766e;
+  --forge-amber: #f59e0b;
+  --forge-slate: #0f172a;
+  --forge-surface-light: #f8fafc;
+  --forge-surface-dark: #020617;
+}
+
+body {
+  background-color: var(--forge-surface-light);
+  color: var(--forge-slate);
+}
+
+.dark body {
+  background-color: var(--forge-surface-dark);
+  color: #e2e8f0;
+}
+
+.prose-forge a {
+  color: var(--forge-teal);
+}
+
+.tag-pill {
+  display: inline-block;
+  padding: 0.15rem 0.6rem;
+  border-radius: 9999px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  background-color: rgba(15, 118, 110, 0.1);
+  color: var(--forge-teal);
+}

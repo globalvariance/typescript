@@ -1,0 +1,5 @@
+* @nexusworks/maintainers
+
+/docs/case-studies/ @nexusworks/staff-engineers
+/docs/adr/ @nexusworks/staff-engineers
+/site/ @nexusworks/maintainers

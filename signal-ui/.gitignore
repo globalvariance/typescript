@@ -1,0 +1,32 @@
+node_modules/
+**/node_modules/
+
+# Build output
+dist/
+**/dist/
+build/
+**/build/
+storybook-static/
+.turbo/
+
+# Angular
+.angular/
+
+# Testing
+coverage/
+playwright-report/
+test-results/
+
+# Env
+.env
+.env*.local
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*

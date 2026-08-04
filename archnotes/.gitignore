@@ -1,0 +1,21 @@
+# Next.js site
+site/node_modules/
+site/.next/
+site/out/
+site/.turbo/
+site/next-env.d.ts
+site/*.tsbuildinfo
+
+# Env
+.env
+.env*.local
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*

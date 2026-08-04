@@ -1,0 +1,14 @@
+﻿node_modules/
+dist/
+build/
+target/
+.next/
+coverage/
+.turbo/
+.idea/
+.vscode/
+*.log
+.env
+.env.local
+.DS_Store
+Thumbs.db

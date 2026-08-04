@@ -1,0 +1,15 @@
+version: '3.9'
+
+name: archnotes
+
+# Local preview of the built static docs site. For content authoring, prefer
+# `cd site && npm run dev` for fast refresh; this compose file mirrors what
+# actually gets deployed to GitHub Pages.
+services:
+  docs-site:
+    build:
+      context: .
+      dockerfile: site/Dockerfile
+    container_name: forge-playbook-site
+    ports:
+      - "8081:80"

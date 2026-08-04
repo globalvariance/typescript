@@ -1,0 +1,123 @@
+/**
+ * NexusWorks design tokens as CSS custom properties.
+ * Framework-agnostic: consumed directly by @nexusworks/react (via CSS
+ * Modules/vanilla-extract) and @nexusworks/angular (via component styles),
+ * so both libraries render pixel-identical primitives from one source.
+ */
+:root {
+  /* Color: brand */
+  --forge-color-teal-50: #f0fdfa;
+  --forge-color-teal-100: #ccfbf1;
+  --forge-color-teal-500: #14b8a6;
+  --forge-color-teal-700: #0f766e;
+  --forge-color-teal-900: #134e4a;
+
+  --forge-color-amber-50: #fffbeb;
+  --forge-color-amber-100: #fef3c7;
+  --forge-color-amber-500: #f59e0b;
+  --forge-color-amber-700: #b45309;
+  --forge-color-amber-900: #78350f;
+
+  /* Color: neutral */
+  --forge-color-neutral-0: #ffffff;
+  --forge-color-neutral-50: #f8fafc;
+  --forge-color-neutral-100: #f1f5f9;
+  --forge-color-neutral-200: #e2e8f0;
+  --forge-color-neutral-300: #cbd5e1;
+  --forge-color-neutral-500: #64748b;
+  --forge-color-neutral-700: #334155;
+  --forge-color-neutral-800: #1e293b;
+  --forge-color-neutral-900: #0f172a;
+  --forge-color-neutral-950: #020617;
+
+  /* Color: semantic */
+  --forge-color-success: #16a34a;
+  --forge-color-warning: #f59e0b;
+  --forge-color-danger: #dc2626;
+  --forge-color-info: #0ea5e9;
+
+  /* Color: theme-mapped (light default) */
+  --forge-color-bg: var(--forge-color-neutral-0);
+  --forge-color-bg-subtle: var(--forge-color-neutral-50);
+  --forge-color-fg: var(--forge-color-neutral-900);
+  --forge-color-fg-muted: var(--forge-color-neutral-500);
+  --forge-color-border: var(--forge-color-neutral-200);
+  --forge-color-primary: var(--forge-color-teal-700);
+  --forge-color-primary-hover: var(--forge-color-teal-900);
+  --forge-color-accent: var(--forge-color-amber-500);
+
+  /* Spacing */
+  --forge-space-1: 4px;
+  --forge-space-2: 8px;
+  --forge-space-3: 12px;
+  --forge-space-4: 16px;
+  --forge-space-5: 20px;
+  --forge-space-6: 24px;
+  --forge-space-8: 32px;
+  --forge-space-10: 40px;
+  --forge-space-12: 48px;
+  --forge-space-16: 64px;
+
+  /* Radius */
+  --forge-radius-sm: 4px;
+  --forge-radius-md: 8px;
+  --forge-radius-lg: 12px;
+  --forge-radius-full: 9999px;
+
+  /* Typography */
+  --forge-font-display: Geist, Satoshi, system-ui, sans-serif;
+  --forge-font-body: Inter, system-ui, sans-serif;
+  --forge-font-mono: 'JetBrains Mono', monospace;
+  --forge-font-size-xs: 12px;
+  --forge-font-size-sm: 14px;
+  --forge-font-size-md: 16px;
+  --forge-font-size-lg: 18px;
+  --forge-font-size-xl: 20px;
+  --forge-font-weight-regular: 400;
+  --forge-font-weight-medium: 500;
+  --forge-font-weight-semibold: 600;
+  --forge-font-weight-bold: 700;
+  --forge-line-height-tight: 1.2;
+  --forge-line-height-normal: 1.5;
+
+  /* Motion */
+  --forge-duration-fast: 120ms;
+  --forge-duration-base: 200ms;
+  --forge-duration-slow: 320ms;
+  --forge-easing-standard: cubic-bezier(0.2, 0, 0, 1);
+  --forge-easing-decelerate: cubic-bezier(0, 0, 0, 1);
+
+  /* Elevation */
+  --forge-shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.06);
+  --forge-shadow-md: 0 4px 12px rgba(15, 23, 42, 0.1);
+  --forge-shadow-lg: 0 12px 32px rgba(15, 23, 42, 0.16);
+
+  /* Z-index scale */
+  --forge-z-dropdown: 1000;
+  --forge-z-overlay: 1100;
+  --forge-z-modal: 1200;
+  --forge-z-toast: 1300;
+  --forge-z-tooltip: 1400;
+
+  /* Focus ring — shared across React and Angular components for a11y parity */
+  --forge-focus-ring: 0 0 0 2px var(--forge-color-bg), 0 0 0 4px var(--forge-color-teal-500);
+}
+
+[data-theme='dark'] {
+  --forge-color-bg: var(--forge-color-neutral-950);
+  --forge-color-bg-subtle: var(--forge-color-neutral-900);
+  --forge-color-fg: var(--forge-color-neutral-50);
+  --forge-color-fg-muted: var(--forge-color-neutral-300);
+  --forge-color-border: var(--forge-color-neutral-700);
+  --forge-color-primary: var(--forge-color-teal-500);
+  --forge-color-primary-hover: var(--forge-color-teal-100);
+  --forge-color-accent: var(--forge-color-amber-500);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --forge-duration-fast: 0ms;
+    --forge-duration-base: 0ms;
+    --forge-duration-slow: 0ms;
+  }
+}

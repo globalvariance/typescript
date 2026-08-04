@@ -1,0 +1,6 @@
+* @nexusworks/maintainers
+
+/packages/tokens/ @nexusworks/design-systems
+/packages/react/ @nexusworks/design-systems
+/packages/angular/ @nexusworks/design-systems
+/.github/ @nexusworks/maintainers

@@ -1,0 +1,12 @@
+{
+  "version": "0.2",
+  "language": "en",
+  "words": [
+    "nexusworks", "pgvector", "Qdrant", "sharding", "resharding", "consistents",
+    "idempotency", "backpressure", "fanout", "keyspace", "vnode", "vnodes",
+    "quorum", "quorums", "leaderless", "multitenancy", "multitenant",
+    "colocated", "webhooks", "denormalized", "OLTP", "OLAP", "CQRS",
+    "changelog", "changesets", "mermaid", "tailwindcss"
+  ],
+  "ignorePaths": ["node_modules/**", "site/.next/**", "site/out/**"]
+}

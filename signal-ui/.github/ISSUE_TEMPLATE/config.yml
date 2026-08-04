@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Security vulnerability
+    url: https://github.com/nexusworks/signal-ui/security/policy
+    about: Please report security issues privately per SECURITY.md, not as a public issue.
+  - name: Discussions
+    url: https://github.com/nexusworks/signal-ui/discussions
+    about: Ask questions or propose design system changes before filing an issue.

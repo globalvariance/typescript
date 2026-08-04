@@ -1,0 +1,107 @@
+.forge-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--forge-space-2);
+  font-family: var(--forge-font-body);
+  font-weight: var(--forge-font-weight-semibold);
+  border-radius: var(--forge-radius-md);
+  border: 1px solid transparent;
+  cursor: pointer;
+  transition:
+    background-color var(--forge-duration-fast) var(--forge-easing-standard),
+    border-color var(--forge-duration-fast) var(--forge-easing-standard),
+    color var(--forge-duration-fast) var(--forge-easing-standard);
+  position: relative;
+}
+
+.forge-button:focus-visible {
+  outline: none;
+  box-shadow: var(--forge-focus-ring);
+}
+
+.forge-button:disabled {
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+/* Sizes */
+.forge-button--sm {
+  height: 32px;
+  padding: 0 var(--forge-space-3);
+  font-size: var(--forge-font-size-sm);
+}
+.forge-button--md {
+  height: 40px;
+  padding: 0 var(--forge-space-4);
+  font-size: var(--forge-font-size-md);
+}
+.forge-button--lg {
+  height: 48px;
+  padding: 0 var(--forge-space-6);
+  font-size: var(--forge-font-size-lg);
+}
+
+/* Variants */
+.forge-button--primary {
+  background-color: var(--forge-color-primary);
+  color: var(--forge-color-neutral-0);
+}
+.forge-button--primary:hover:not(:disabled) {
+  background-color: var(--forge-color-primary-hover);
+}
+
+.forge-button--secondary {
+  background-color: var(--forge-color-bg-subtle);
+  color: var(--forge-color-fg);
+  border-color: var(--forge-color-border);
+}
+.forge-button--secondary:hover:not(:disabled) {
+  background-color: var(--forge-color-neutral-100);
+}
+
+.forge-button--ghost {
+  background-color: transparent;
+  color: var(--forge-color-primary);
+}
+.forge-button--ghost:hover:not(:disabled) {
+  background-color: var(--forge-color-teal-50, rgba(15, 118, 110, 0.08));
+}
+
+.forge-button--danger {
+  background-color: var(--forge-color-danger);
+  color: var(--forge-color-neutral-0);
+}
+.forge-button--danger:hover:not(:disabled) {
+  filter: brightness(0.9);
+}
+
+.forge-button__spinner {
+  display: inline-flex;
+  width: 16px;
+  height: 16px;
+  animation: forge-spin 0.8s linear infinite;
+  position: absolute;
+}
+
+.forge-button__label--hidden {
+  visibility: hidden;
+}
+
+.forge-button__icon {
+  display: inline-flex;
+  width: 16px;
+  height: 16px;
+}
+
+@keyframes forge-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .forge-button__spinner {
+    animation: none;
+  }
+}
