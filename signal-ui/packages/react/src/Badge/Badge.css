@@ -1,0 +1,71 @@
+.nw-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  font-family: var(--nw-font-sans, "Satoshi", system-ui, sans-serif);
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  line-height: 1;
+  border-radius: 999px;
+  white-space: nowrap;
+  vertical-align: middle;
+}
+
+.nw-badge--sm {
+  font-size: 0.6875rem;
+  padding: 0.2rem 0.45rem;
+}
+
+.nw-badge--md {
+  font-size: 0.75rem;
+  padding: 0.28rem 0.55rem;
+}
+
+.nw-badge__icon {
+  display: inline-flex;
+  width: 0.85em;
+  height: 0.85em;
+}
+
+.nw-badge--soft.nw-badge--neutral {
+  background: color-mix(in srgb, #0f172a 8%, transparent);
+  color: #0f172a;
+}
+
+.nw-badge--soft.nw-badge--success {
+  background: color-mix(in srgb, #059669 14%, transparent);
+  color: #047857;
+}
+
+.nw-badge--soft.nw-badge--warning {
+  background: color-mix(in srgb, #f59e0b 18%, transparent);
+  color: #b45309;
+}
+
+.nw-badge--soft.nw-badge--danger {
+  background: color-mix(in srgb, #dc2626 14%, transparent);
+  color: #b91c1c;
+}
+
+.nw-badge--soft.nw-badge--info {
+  background: color-mix(in srgb, #0f766e 14%, transparent);
+  color: #0f766e;
+}
+
+.nw-badge--outline {
+  background: transparent;
+  border: 1px solid currentColor;
+}
+
+.nw-badge--outline.nw-badge--neutral { color: #334155; }
+.nw-badge--outline.nw-badge--success { color: #047857; }
+.nw-badge--outline.nw-badge--warning { color: #b45309; }
+.nw-badge--outline.nw-badge--danger { color: #b91c1c; }
+.nw-badge--outline.nw-badge--info { color: #0f766e; }
+
+@media (prefers-color-scheme: dark) {
+  .nw-badge--soft.nw-badge--neutral {
+    background: color-mix(in srgb, #f8fafc 12%, transparent);
+    color: #e2e8f0;
+  }
+}
